@@ -1,0 +1,15 @@
+[package]
+name = "intact-nds"
+version.workspace = true
+edition.workspace = true
+repository.workspace = true
+description = "A Nintendo DS emulator core"
+license = "MIT OR Apache-2.0"
+keywords = ["nds", "nintendo-ds", "emulator", "arm9"]
+categories = ["emulators"]
+rust-version = "1.89"
+readme = "README.md"
+
+[dependencies]
+intact-arm = "0.1.1"
+intact-state = "0.1.0"

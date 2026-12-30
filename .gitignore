@@ -1,0 +1,15 @@
+target/
+.DS_Store
+
+# Test ROMs and copyrighted game data: never commit.
+.test-data
+bios/
+bios7.bin
+bios9.bin
+firmware.bin
+*.nds
+*.sav
+
+# What stand-in/build.sh lists on request.
+arm7.lst
+arm9.lst
